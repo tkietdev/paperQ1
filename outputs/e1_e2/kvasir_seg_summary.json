@@ -1,0 +1,49 @@
+{
+  "dataset": "kvasir_seg",
+  "n_samples": 20,
+  "mean_pseudo_dice": 0.11442671758441578,
+  "mean_sam_iou_pred": 0.7026253819465638,
+  "error_taxonomy": {
+    "boundary_shift": 11,
+    "wrong_object": 5,
+    "over_segment": 3,
+    "good": 1
+  },
+  "correlations": {
+    "consistency_iou": {
+      "spearman_r": -0.5257726635734502,
+      "spearman_p": 0.017266448327618932,
+      "pearson_r": -0.39101138114250356,
+      "pearson_p": 0.0882500551067144
+    },
+    "entropy": {
+      "spearman_r": -0.16364105955600178,
+      "spearman_p": 0.4905886756422071,
+      "pearson_r": 0.03038810747159873,
+      "pearson_p": 0.8987995371002018
+    },
+    "specular_highlight": {
+      "spearman_r": -0.46533983642180915,
+      "spearman_p": 0.03868019898596813,
+      "pearson_r": -0.29636681655905617,
+      "pearson_p": 0.2045162771776882
+    },
+    "motion_blur": {
+      "spearman_r": -0.351525239046226,
+      "spearman_p": 0.12855344167994914,
+      "pearson_r": -0.408263496647427,
+      "pearson_p": 0.07392839464646817
+    },
+    "low_contrast": {
+      "spearman_r": 0.20303612944911328,
+      "spearman_p": 0.3905980314391564,
+      "pearson_r": 0.3322462419208291,
+      "pearson_p": 0.152369537871143
+    }
+  },
+  "decision_gate": {
+    "min_r": 0.2,
+    "max_p": 0.05,
+    "passed": true
+  }
+}

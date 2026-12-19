@@ -1,0 +1,10 @@
+{
+  "tag": "unet_sup_kvasir_seg_5pct_seed42",
+  "best_val_dice": 0.4732651127420741,
+  "test": {
+    "dice": 0.42276331752469426,
+    "iou": 0.29612000071535105,
+    "dice_non_empty": 0.42276331752469426,
+    "dice_empty": NaN
+  }
+}

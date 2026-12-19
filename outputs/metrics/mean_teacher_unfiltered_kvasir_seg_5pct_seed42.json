@@ -1,0 +1,10 @@
+{
+  "tag": "mean_teacher_unfiltered_kvasir_seg_5pct_seed42",
+  "best_val_dice": 0.443252736352029,
+  "test": {
+    "dice": 0.39772415962388935,
+    "iou": 0.2728355554485847,
+    "dice_non_empty": 0.39772415962388935,
+    "dice_empty": NaN
+  }
+}
