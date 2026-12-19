@@ -1,0 +1,21 @@
+# Cấu hình chung cho toàn bộ thí nghiệm
+project_name: "artifact-aware-ssl-seg"
+seeds: [42, 123, 2026]
+labeled_ratios: [0.01, 0.05, 0.10, 0.20]
+
+hardware:
+  device: "cuda"
+  max_vram_gb: 16
+  num_workers: 4
+
+foundation_models:
+  candidates: ["sam_vit_b", "medsam", "sam2_hiera_small"]
+  prompt_perturbations: 5
+  offline_cache_dir: "outputs/pseudo_labels"
+
+ssl:
+  backbone: "unet"
+  frameworks: ["mean_teacher", "unimatch"]
+
+evaluation:
+  metrics: ["dice", "iou", "hd95", "ece", "retention_rate"]

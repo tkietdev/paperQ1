@@ -1,0 +1,11 @@
+# Cấu hình cho E1 (Error Taxonomy) & E2 (Artifact-Error Correlation)
+experiment: "E1_E2_artifact_analysis"
+decision_gate:
+  min_correlation_r: 0.20
+  max_p_value: 0.05
+
+error_taxonomy:
+  - "boundary_shift"   # Lệch biên
+  - "under_segment"    # Sót vùng tổn thương
+  - "over_segment"     # Tràn ra nền
+  - "wrong_object"     # Nhầm đối tượng

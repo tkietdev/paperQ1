@@ -1,0 +1,12 @@
+dataset:
+  name: "ultrasound_nerve_segmentation"
+  modality: "ultrasound"
+  root_dir: "data/raw/ultrasound_nerve"
+  split_file: "data/splits/ultrasound_nerve_splits.json"
+  split_strategy: "patient_level"  # Bắt buộc chia theo bệnh nhân, không chia theo ảnh
+  report_empty_mask_separately: true
+
+artifacts:
+  - "acoustic_shadow"    # Tỷ lệ cường độ vùng dưới tổn thương vs hai bên cùng độ sâu
+  - "speckle"            # Hệ số biến thiên cục bộ (std / mean)
+  - "blurred_boundary"   # Độ lớn gradient trung bình dọc biên mặt nạ

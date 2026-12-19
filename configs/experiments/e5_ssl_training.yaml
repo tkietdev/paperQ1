@@ -1,0 +1,10 @@
+# Cấu hình cho E5 (Full SSL Training) & E6 (Cross-Dataset)
+experiment: "E5_E6_ssl_training"
+filter:
+  model_type: "logistic_regression"  # hoặc "shallow_decision_tree"
+  dice_quality_threshold: 0.70
+  weighting_mode: "soft"             # "soft" (trọng số) hoặc "hard" (ngưỡng)
+
+cross_dataset_eval:
+  ultrasound_extra: "busi"
+  endoscopy_extra: "cvc_clinicdb"

@@ -1,0 +1,15 @@
+dataset:
+  name: "kvasir_seg"
+  modality: "endoscopy"
+  root_dir: "data/raw/kvasir_seg"
+  split_file: "data/splits/kvasir_seg_splits.json"
+  split_strategy: "fixed_seed"
+  counts:
+    train: 800
+    val: 100
+    test: 100
+
+artifacts:
+  - "specular_highlight" # Tỷ lệ điểm ảnh bão hòa sáng cao, độ bão hòa màu thấp
+  - "motion_blur"        # Phương sai Laplacian của ảnh
+  - "low_contrast"       # Khoảng cách màu giữa vùng trong mặt nạ và vành đai ngoài
